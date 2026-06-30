@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="eng">
+
+<header>
+	<h1> Student Portfolio Page</h1> <!-- header big title -->
+	<nav class="navbar">
+		<li><a href="#about">About me</a></li>
+		<li><a href="#contact">Contact</a></li>
+	</nav>
+
+</header>
+
+<body>
+	<h2> Renz Gibrealle Ardiente</h2>
+</body>
+<main>
+	<section>
+		<h3> This is my Student Portfolio Page <h3>
+			<ul>
+				<li> I am, an Information Technology Student</li>
+				<li> I can, diagnose and fix Computer hardware</li>
+				<li> I can, be a team player</li>
+			</ul>
+		<h4> My career goals </h4>
+		<ol>
+			<li> Mastering common coding languages </li>
+			<li> Bettering my designs </li>
+			<li> Landing a stable career </li>
+		</ol>
+<a href ="https://www.reddit.com/r/MemeTemplatesOfficial/comments/st0hmx/ive_been_looking_for_a_little_bit_but_i_cant_seem/"> Cat </a> 	
+<video controls width = "400">
+	<source src ="orange.mp4" type="video/mp4">	
+</video>		
+
+	<img src="larp.jpg" width ="300" alt="stare cat">
+
+	<h5> Contact me: </h5>
+	<form>
+		<label> Name </label>
+		<input type="text" value="" name="name">
+		<label> Email </label>
+		<input type="email" required>
+		<label> Message </label>
+		<input type ="text" value="" message="message">
+		<button> Submit </button>
+	</form>
+</h3>
+</h
+
+
+
+
